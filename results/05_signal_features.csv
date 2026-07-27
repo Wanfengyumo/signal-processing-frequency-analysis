@@ -1,0 +1,6 @@
+﻿Feature,Before filtering,After filtering
+RMS,1.155322592635023,0.8939848261446751
+Peak amplitude,4.0087399620593205,2.8065542141265913
+Dominant frequency (Hz),50.0,50.0
+Useful-band energy ratio,0.639940284535641,0.9946752116023743
+SNR relative to clean signal (dB),0.2671799877283072,6.718318524686397

@@ -1,0 +1,4 @@
+﻿Operating state,Expected dominant frequency (Hz),Detected dominant frequency (Hz),Filtered signal RMS
+State 1,50,50.0,0.8404212713756163
+State 2,70,70.0,0.8491543223623862
+State 3,90,90.0,0.8529548142622599

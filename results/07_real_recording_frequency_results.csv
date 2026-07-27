@@ -1,0 +1,4 @@
+﻿Segment,Start time (s),End time (s),Detected frequency (Hz)
+Expected 440 Hz,3.5,7.5,440.0
+Expected 660 Hz,8.5,12.5,660.0
+Expected 880 Hz,13.5,17.5,880.0
